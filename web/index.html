@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | TOCFL Studio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23b91c1c%22/><text x=%2250%22 y=%2268%22 font-family=%22sans-serif%22 font-weight=%22800%22 font-size=%2244%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>華</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="studio/studio.css">
+</head>
+<body class="hanzi-scale-large">
+
+  <a class="skip-link" href="#mainContent">Lewati ke konten</a>
+  <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+  <div class="app-shell">
+    <aside id="appSidebar" class="app-sidebar" aria-label="Menu modul">
+      <div class="sidebar-brand">
+        <a class="studio-brand" href="#beranda" data-tab="tab-home">
+          <span class="brand-logo" lang="zh-Hant">華</span>
+          <span><strong class="brand-name">TOCFL Studio</strong><small class="brand-desc">Novice &amp; Band A</small></span>
+        </a>
+        <button type="button" id="btnCloseSidebarMobile" class="btn-icon-only btn-sidebar-close mobile-only" aria-label="Tutup menu"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </div>
+      <nav class="sidebar-nav" aria-label="Navigasi modul">
+        <a class="tab-btn" href="#beranda" data-tab="tab-home"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5M5 9v11h5v-6h4v6h5V9"/></svg><span>Beranda</span></a>
+        <a class="tab-btn" href="#pelajaran" data-tab="tab-lessons"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h6a3 3 0 0 1 3 3v14a5 5 0 0 0-4-2H3zM21 4h-6a3 3 0 0 0-3 3v14a5 5 0 0 1 4-2h5z"/></svg><span>Pelajaran</span></a>
+        <a class="tab-btn" href="#flashcard" data-tab="tab-flashcard"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M4 7h16v13H4zM7 11h6m-6 4h9"/></svg><span>Flashcard</span></a>
+        <a class="tab-btn" href="#kosakata" data-tab="tab-vocab"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 15.5 21 21M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"/></svg><span>Bank kosakata</span></a>
+        <div class="sidebar-section-label">Latihan keterampilan</div>
+        <a class="tab-btn" href="#membaca" data-tab="tab-reading"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v18H4zM8 7h8m-8 5h8m-8 5h5"/></svg><span>Membaca</span></a>
+        <a class="tab-btn" href="#mendengar" data-tab="tab-listening"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 13h4v7H3zm14 0h4v7h-4z"/></svg><span>Mendengar</span></a>
+        <a class="tab-btn" href="#menulis" data-tab="tab-writing"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5 5 5M3 21l5-1 12-12-5-5L3 15z"/></svg><span>Menulis</span></a>
+        <a class="tab-btn" href="#berbicara" data-tab="tab-speaking"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6a4 4 0 0 1 8 0v5a4 4 0 0 1-8 0zM4 11a8 8 0 0 0 16 0m-8 8v3m-4 0h8"/></svg><span>Berbicara</span></a>
+        <div class="sidebar-section-label">Ujian</div>
+        <a class="tab-btn" href="#simulasi-band-a" data-tab="tab-mock"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM9 9h5m-5 4h6m-6 4h4"/></svg><span>Simulasi Band A</span></a>
+        <a class="tab-btn" href="#prediksi" data-tab="tab-prediction"><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg><span>Prediksi Bab 1–8</span></a>
+      </nav>
+      <div class="sidebar-footer">Belajar Mandarin Taiwan</div>
+    </aside>
+
+    <main class="app-main" id="mainContent" tabindex="-1">
+      <header class="app-topbar">
+        <div class="topbar-left">
+          <button type="button" id="btnToggleSidebar" class="btn-sidebar-toggle" aria-label="Buka menu" aria-controls="appSidebar" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+          <a class="studio-brand studio-brand-mobile" href="#beranda" data-tab="tab-home">
+            <span class="brand-logo" lang="zh-Hant">華</span><strong class="brand-name">TOCFL Studio</strong>
+          </a>
+          <span id="studioRouteTitle" class="studio-route-title">Ruang belajar</span>
+        </div>
+        <div class="topbar-right">
+          <div class="hanzi-scaler-control">
+            <label for="hanziSizeSelect" class="scaler-label">Hanzi</label>
+            <select id="hanziSizeSelect" class="form-select form-select-sm">
+              <option value="hanzi-scale-normal">Standar</option>
+              <option value="hanzi-scale-large" selected>Besar</option>
+              <option value="hanzi-scale-xlarge">Ekstra besar</option>
+            </select>
+          </div>
+          <label class="toggle-pill-switch">
+            <input type="checkbox" id="globalTogglePinyin" checked>
+            <span>Pinyin</span>
+          </label>
+        </div>
+      </header>
+
+      <div class="app-content-body">
+        <noscript><p class="studio-no-script">Aktifkan JavaScript untuk membuka materi, latihan, dan simulasi TOCFL.</p></noscript>
+        <section id="tab-home" class="tab-view studio-home" aria-labelledby="home-title">
+          <div class="studio-intro">
+            <h1 id="home-title" data-screen-title tabindex="-1">Belajar Mandarin Taiwan</h1>
+            <p class="studio-intro-desktop">Pelajari materi per bab, latih empat keterampilan, lalu ukur kesiapanmu lewat simulasi.</p>
+            <p class="studio-intro-mobile">Persiapan TOCFL Novice &amp; Band A</p>
+          </div>
+
+          <div class="studio-hero">
+            <div class="studio-hero-copy">
+              <p class="studio-hero-meta"><span lang="zh-Hant">時代華語</span> <span class="studio-slash">/</span> Bab 1 dari 8</p>
+              <h2>Teman Sekelas Baru</h2>
+              <p class="studio-hero-description">Perkenalkan diri, sebutkan asal negara, dan sapa teman sekelas.</p>
+              <div class="studio-hero-actions">
+                <a class="studio-action studio-action-light" href="#pelajaran/bab-1" data-tab="tab-lessons" data-lesson="b1l1">Buka pelajaran</a>
+                <a class="studio-action studio-action-white" href="#flashcard" data-tab="tab-flashcard">Latih flashcard</a>
+              </div>
+            </div>
+            <div class="studio-hero-hanzi" lang="zh-Hant" aria-label="新同學">
+              <span aria-hidden="true">新</span><span aria-hidden="true">同</span><span aria-hidden="true">學</span>
+            </div>
+          </div>
+
+          <section class="studio-home-block" aria-labelledby="home-skills">
+            <h2 id="home-skills">Latihan keterampilan</h2>
+            <div class="studio-skill-grid">
+              <a class="studio-skill-card" href="#membaca" data-tab="tab-reading"><span class="studio-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v18H4zM8 7h8m-8 5h8m-8 5h5"/></svg></span><strong>Membaca</strong><small>Pahami kalimat dan bacaan.</small><svg class="studio-chevron" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+              <a class="studio-skill-card" href="#mendengar" data-tab="tab-listening"><span class="studio-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 13h4v7H3zm14 0h4v7h-4z"/></svg></span><strong>Mendengar</strong><small>Dengarkan dialog dan respons.</small><svg class="studio-chevron" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+              <a class="studio-skill-card" href="#menulis" data-tab="tab-writing"><span class="studio-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5 5 5M3 21l5-1 12-12-5-5L3 15z"/></svg></span><strong>Menulis</strong><small>Susun kalimat dan tulis pesan.</small><svg class="studio-chevron" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+              <a class="studio-skill-card" href="#berbicara" data-tab="tab-speaking"><span class="studio-card-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6a4 4 0 0 1 8 0v5a4 4 0 0 1-8 0zM4 11a8 8 0 0 0 16 0m-8 8v3m-4 0h8"/></svg></span><strong>Berbicara</strong><small>Latih jawaban dengan timer.</small><svg class="studio-chevron" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+            </div>
+          </section>
+          <section class="studio-home-block studio-exams" aria-labelledby="home-exams">
+            <h2 id="home-exams">Persiapan ujian</h2>
+            <div class="studio-exam-grid">
+              <a class="studio-exam-card" href="#simulasi-band-a" data-tab="tab-mock"><svg class="studio-exam-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM9 9h5m-5 4h6m-6 4h4"/></svg><span><strong>Simulasi Band A</strong><small>Mendengar dan membaca · 60 menit</small></span><svg class="studio-chevron" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+              <a class="studio-exam-card" href="#prediksi" data-tab="tab-prediction"><svg class="studio-exam-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg><span><strong>Prediksi Bab 1–8</strong><small>30 soal · Atur durasi dan batas audio</small></span><svg class="studio-chevron" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+            </div>
+          </section>
+        </section>
+
+        <!-- ================================================================
+             VIEW 1: PELAJARAN TAMBAHAN (時代華語 B1L1-L8)
+             ================================================================ -->
+        <section id="tab-lessons" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar studio-lesson-header">
+            <div class="studio-lesson-title-block">
+              <p id="lessonChapterMeta" class="studio-lesson-meta"></p>
+              <h2 id="lessonChapterTitle" data-screen-title tabindex="-1" class="view-title">Pelajaran</h2>
+              <p id="lessonChapterSummary" class="view-desc"></p>
+              <p id="lessonChapterPinyin" class="studio-lesson-pinyin pinyin-toggleable"></p>
+            </div>
+            <div class="studio-lesson-actions">
+              <label class="lesson-picker-wrap" for="lessonDetailSelect">
+                <span class="input-label">Pilih bab</span>
+                <select id="lessonDetailSelect" class="form-select"></select>
+              </label>
+              <div class="studio-lesson-buttons">
+                <button type="button" id="btnListenLessonTitle" class="btn-secondary">Dengarkan judul</button>
+                <button type="button" id="btnOpenLessonDeck" class="btn-primary">Latih flashcard</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-lesson-layout">
+            <div class="studio-lesson-main">
+              <div class="mode-switch-pill lesson-panel-options" aria-label="Bagian pelajaran">
+                <button class="mode-btn active" type="button" data-lesson-panel="vocab" aria-pressed="true">Kosakata</button>
+                <button class="mode-btn" type="button" data-lesson-panel="grammar" aria-pressed="false">Tata bahasa</button>
+                <button class="mode-btn" type="button" data-lesson-panel="reading" aria-pressed="false">Bacaan</button>
+              </div>
+              <div id="lessonDetailContent" class="lesson-view-content"></div>
+            </div>
+            <nav id="lessonChapters" class="lesson-chapters" aria-label="Daftar bab"></nav>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 2: FLASHCARD HAFALAN HURUF & MENYUSUN KATA TATA BAHASA
+             ================================================================ -->
+        <section id="tab-flashcard" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar">
+            <div>
+              <h2 data-screen-title tabindex="-1" class="view-title">Flashcard &amp; susun kata</h2>
+              <p class="view-desc">Hafalkan bentuk goresan huruf Hanzi dengan kotak Tianzige (田字格) berukuran besar dan latih penyusunan kata sesuai rumus tata bahasa.</p>
+            </div>
+            <div class="mode-switch-pill">
+              <button type="button" class="mode-btn active" id="btnSubModeFlashcard" aria-pressed="true">Flashcard</button>
+              <button type="button" class="mode-btn" id="btnSubModeGrammarBuilder" aria-pressed="false">Susun kata</button>
+            </div>
+          </div>
+
+          <!-- SUB-VIEW A: 3D FLASHCARD DECK -->
+          <div id="subViewFlashcardDeck">
+            <div class="fc-toolbar-card">
+              <div class="fc-toolbar-group">
+                <label for="fcSourceSelect" class="input-label">Sumber Materi Kartu:</label>
+                <select id="fcSourceSelect" class="form-select">
+                  <optgroup label="Materi Pelajaran 時代華語 (Buku 1)">
+                    <option value="b1l1" selected>Bab 1: 新同學 (Teman Sekelas Baru)</option>
+                    <option value="b1l2">Bab 2: 你幾點去學校？ (Waktu &amp; Rutinitas)</option>
+                    <option value="b1l3">Bab 3: 買生日禮物 (Belanja &amp; Harga)</option>
+                    <option value="b1l4">Bab 4: 你要咖啡還是茶？ (Makanan &amp; Minuman)</option>
+                    <option value="b1l5">Bab 5: 我的錢包在哪裡？ (Lokasi &amp; Posisi)</option>
+                    <option value="b1l6">Bab 6: 週末去打網球吧！ (Hobi &amp; Akhir Pekan)</option>
+                    <option value="b1l7">Bab 7: 怎麼到飯店去？ (Transportasi &amp; Rute)</option>
+                    <option value="b1l8">Bab 8: 這條裙子真好看 (Pakaian &amp; Ukuran)</option>
+                    <option value="all_lessons">Gabungan Semua Bab (Bab 1 s.d. Bab 8)</option>
+                  </optgroup>
+                  <optgroup label="Bank Kosakata Resmi SC-TOP TOCFL">
+                    <option value="tocfl_n1">TOCFL Novice 1 (準備級一級 - 160 Kata)</option>
+                    <option value="tocfl_n2">TOCFL Novice 2 (準備級二級 - 234 Kata)</option>
+                    <option value="tocfl_l1">TOCFL Band A Level 1 (入門級 - 347 Kata)</option>
+                    <option value="tocfl_l2">TOCFL Band A Level 2 (基礎級 - 485 Kata)</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="fc-toolbar-group">
+                <label for="fcRecallModeSelect" class="input-label">Mode Hafalan:</label>
+                <select id="fcRecallModeSelect" class="form-select">
+                  <option value="choice" selected>Tebak Pilihan (Pinyin + Arti)</option>
+                  <option value="type">Ketik Tebakan (Pinyin + Arti)</option>
+                  <option value="classic">Flashcard Klasik (Balik Kartu)</option>
+                </select>
+              </div>
+
+              <div class="fc-toolbar-group">
+                <label for="fcFilterSelect" class="input-label">Filter:</label>
+                <select id="fcFilterSelect" class="form-select">
+                  <option value="ALL">Semua Kartu</option>
+                  <option value="UNMASTERED">Belum Hafal (Perlu Diulang)</option>
+                  <option value="MASTERED">Sudah Hafal</option>
+                </select>
+              </div>
+
+              <div class="fc-toolbar-group">
+                <label class="toggle-pill-switch">
+                  <input type="checkbox" id="fcToggleGrid" checked>
+                  <span>Garis Tianzige (田字格)</span>
+                </label>
+              </div>
+
+              <div class="fc-mastery-box">
+                <div class="fc-mastery-label" id="fcMasteryStatsText">Hafal: 0 / 0 (0%)</div>
+                <div class="fc-progress-track">
+                  <div class="fc-progress-fill" id="fcMasteryProgressFill" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flashcard Counter & Stage -->
+            <div class="fc-stage-header">
+              <div class="fc-stage-badges">
+                <span id="fcCardCounter" class="fc-counter-badge">Kartu 1 dari 19</span>
+                <span id="fcStreakBadge" class="fc-streak-badge">Streak Benar: 0</span>
+              </div>
+              <span class="fc-shortcut-hint">Pintasan: [Spasi] Balik Kartu · [Enter] Lanjut Saat Terjawab · [Panah Kiri/Kanan] Navigasi · [S] Suara</span>
+            </div>
+
+            <div id="flashcardStage" class="flashcard-stage-container"></div>
+
+            <!-- Flashcard Action Controls -->
+            <div class="fc-controls-bar">
+              <button type="button" class="btn-secondary btn-lg" id="btnFcPrev">Kartu Sebelumnya</button>
+              <button type="button" class="btn-secondary btn-lg" id="btnFcFlip">Balik Kartu (Flip)</button>
+              <button type="button" class="btn-secondary btn-lg" id="btnFcSpeakCurrent">Dengarkan Lafal</button>
+              <button type="button" class="btn-secondary btn-lg" id="btnFcShuffle">Acak Urutan</button>
+              <button type="button" class="btn-primary btn-lg" id="btnFcNext">Kartu Berikutnya</button>
+            </div>
+
+            <div class="fc-mastery-actions">
+              <button type="button" class="btn-danger btn-lg" id="btnFcMarkUnmastered">
+                Belum Hafal (Ulangi Lagi)
+              </button>
+              <button type="button" class="btn-success btn-lg" id="btnFcMarkMastered">
+                Sudah Hafal (Mengerti)
+              </button>
+            </div>
+          </div>
+
+          <!-- SUB-VIEW B: INTERACTIVE GRAMMAR PATTERN SENTENCE BUILDER -->
+          <div id="subViewGrammarBuilder" style="display: none;">
+            <div class="fc-toolbar-card" style="margin-bottom: 1.5rem;">
+              <div>
+                <h3 style="font-size: 1.15rem; font-weight: 700;">Latihan Menyusun Kata Sesuai Tata Bahasa (語法組句練習)</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Setiap pola tata bahasa dilengkapi 10 varian soal (Positif, Negatif, dan Tanya). Klik nomor 1–10 atau filter bentuk kalimat untuk berlatih.</p>
+              </div>
+              <div class="fc-toolbar-group">
+                <label for="gbLessonFilter" class="input-label">Bab:</label>
+                <select id="gbLessonFilter" class="form-select"></select>
+              </div>
+              <div class="fc-toolbar-group">
+                <label for="gbFormFilter" class="input-label">Bentuk:</label>
+                <select id="gbFormFilter" class="form-select">
+                  <option value="ALL" selected>Semua (Positif &amp; Negatif)</option>
+                  <option value="Positif">Positif</option>
+                  <option value="Negatif">Negatif</option>
+                  <option value="Tanya">Tanya</option>
+                </select>
+              </div>
+              <span id="gbProgressBadge" class="gb-progress-badge">Selesai: 0 / 190 Soal</span>
+            </div>
+
+            <div id="grammarBuilderContainer" class="gb-drills-stream"></div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 3: LATIHAN MEMBACA (READING / 閱讀測驗)
+             ================================================================ -->
+        <section id="tab-reading" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar">
+            <div>
+              <h2 data-screen-title tabindex="-1" class="view-title">Latihan Membaca (Reading / 閱讀測驗)</h2>
+              <p class="view-desc">Latihan pemahaman kalimat, teks situasi, paragraf rumpang, dan bacaan pendek sesuai standar SC-TOP.</p>
+            </div>
+            <div class="view-actions-group">
+              <div class="mode-switch-pill">
+                <button type="button" class="mode-btn active" id="btnReadModeLesson">Sesuai Bab (時代華語)</button>
+                <button type="button" class="mode-btn" id="btnReadModeOfficial">Soal Resmi SC-TOP</button>
+              </div>
+              <div id="readingLessonSelectorWrap">
+                <select id="readingLessonSelect" class="form-select"></select>
+              </div>
+            </div>
+          </div>
+
+          <div id="readingPassageBox" style="margin-bottom: 1.5rem;"></div>
+          <div id="readingResultBanner" style="display: none;"></div>
+          <div id="readingQuestionsContainer" class="questions-stream"></div>
+
+          <div class="sticky-action-bar">
+            <button type="button" class="btn-secondary" id="btnResetReading">Ulangi Latihan</button>
+            <button type="button" class="btn-primary" id="btnSubmitReading">Periksa Semua Jawaban</button>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 4: LATIHAN MENDENGARKAN (LISTENING / 聽力測驗)
+             ================================================================ -->
+        <section id="tab-listening" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar">
+            <div>
+              <h2 data-screen-title tabindex="-1" class="view-title">Latihan Mendengarkan (Listening / 聽力測驗)</h2>
+              <p class="view-desc">Simulasi audio percakapan Mandarin Taiwan (zh-TW) dengan tipe soal gambar, dialog pendek, dan tanya-jawab.</p>
+            </div>
+            <div class="view-actions-group">
+              <label class="toggle-pill-switch" title="Batasi pemutaran audio menjadi 1 kali seperti ujian nyata">
+                <input type="checkbox" id="toggleListeningLimit">
+                <span>Mode Simulasi Resmi (1x Putar)</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="listeningResultBanner" style="display: none;"></div>
+          <div id="listeningQuestionsContainer" class="questions-stream"></div>
+
+          <div class="sticky-action-bar">
+            <button type="button" class="btn-secondary" id="btnResetListening">Ulangi Sesi Listening</button>
+            <button type="button" class="btn-primary" id="btnSubmitListening">Periksa Jawaban &amp; Tampilkan Naskah</button>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 5: LATIHAN MENULIS (WRITING / 寫作測驗)
+             ================================================================ -->
+        <section id="tab-writing" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar">
+            <div>
+              <h2 data-screen-title tabindex="-1" class="view-title">Latihan Menulis (Writing / 寫作測驗)</h2>
+              <p class="view-desc">Simulasi tes menulis berbasis komputer: menyusun kata acak (句子重組) dan menulis pesan/surat pendek (70–120 karakter).</p>
+            </div>
+            <div class="view-actions-group">
+              <select id="writingLessonSelect" class="form-select"></select>
+            </div>
+          </div>
+
+          <div class="mode-switch-pill lesson-panel-options" aria-label="Jenis latihan menulis">
+            <button type="button" class="mode-btn active" data-writing-mode="scramble" aria-pressed="true">Susun kalimat</button>
+            <button type="button" class="mode-btn" data-writing-mode="letter" aria-pressed="false">Tulis pesan</button>
+          </div>
+          <div class="content-section" id="writingScramblePanel">
+            <div class="section-title-bar">
+              <h3>Susun kalimat</h3>
+            </div>
+            <div id="scrambleTasksContainer"></div>
+          </div>
+
+          <div class="content-section" id="writingLetterPanel" hidden>
+            <div class="section-title-bar">
+              <h3>Tulis pesan singkat</h3>
+              <span id="letterStatusBadge" class="badge badge-default">Belum Menulis</span>
+            </div>
+            <div class="letter-task-card">
+              <div class="letter-prompt-box">
+                <div class="prompt-badge">SITUASI TUGAS:</div>
+                <p id="letterPromptText" class="letter-prompt-text font-hanzi"></p>
+                <div id="letterGuideText" class="letter-guide-text"></div>
+              </div>
+
+              <div class="punct-toolbar">
+                <span class="punct-label">Sisipkan Tanda Baca Mandarin:</span>
+                <button type="button" class="btn-punct" id="btnInsertPunctComma">， (Koma)</button>
+                <button type="button" class="btn-punct" id="btnInsertPunctPeriod">。 (Titik)</button>
+                <button type="button" class="btn-punct" id="btnInsertPunctQuestion">？ (Tanya)</button>
+                <button type="button" class="btn-punct" id="btnInsertPunctExclam">！ (Seru)</button>
+              </div>
+
+              <label for="letterInputText" class="input-label">Draf pesan</label>
+              <textarea id="letterInputText" aria-describedby="letterCharCount" class="letter-textarea font-hanzi" rows="6" placeholder="Ketik surat atau pesan Mandarin Anda di sini menggunakan Hanzi Tradisional..."></textarea>
+
+              <div class="letter-footer">
+                <span class="counter-text" id="letterCharCount">0 / 120 Hanzi</span>
+                <button type="button" class="btn-secondary btn-sm" onclick="App.speakZh(document.getElementById('letterInputText').value)">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                  </svg>
+                  <span>Dengarkan Tulisan Anda</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 6: LATIHAN BERBICARA (SPEAKING / 口語測驗)
+             ================================================================ -->
+        <section id="tab-speaking" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar">
+            <div>
+              <h2 data-screen-title tabindex="-1" class="view-title">Latihan berbicara</h2>
+              <p class="view-desc">Simulasi tes berbicara CBT dengan timer persiapan (50 detik) dan waktu bicara (60 detik) sesuai standar resmi SC-TOP.</p>
+            </div>
+            <div class="view-actions-group">
+              <select id="speakingLessonSelect" class="form-select"></select>
+            </div>
+          </div>
+
+          <div class="speaking-workspace-card">
+            <div class="speaking-timer-widget">
+              <span id="speakingPhaseStatus" class="phase-badge phase-idle">Siap untuk Memulai Simulasi</span>
+              <div id="speakingTimerDisplay" class="speaking-timer-clock">00:00</div>
+              <div class="speaking-timer-controls">
+                <button type="button" class="btn-primary" id="btnStartSpeakingPractice">Mulai Simulasi Waktu</button>
+                <button type="button" class="btn-secondary" id="btnResetSpeakingTimer">Reset</button>
+                <button type="button" class="btn-secondary" id="btnReadSpeakingPromptAudio">Dengarkan Pertanyaan</button>
+              </div>
+            </div>
+
+            <div class="speaking-prompt-container">
+              <div class="task-badge">TOPIK PERTANYAAN (口語題目):</div>
+              <div id="speakingPromptBox" class="speaking-prompt-box"></div>
+              <div id="speakingGuideBox"></div>
+            </div>
+
+            <div class="speaking-rubric-box">
+              <h4>Rubrik Evaluasi Mandiri Standar SC-TOP Band A:</h4>
+              <div class="rubric-grid">
+                <div class="rubric-item">
+                  <strong>1. Pelafalan &amp; Nada (語音與聲調)</strong>
+                  <p>Kejelasan konsonan awal (<em>initials</em>), vokal (<em>finals</em>), dan ketepatan nada 1, 2, 3, 4.</p>
+                </div>
+                <div class="rubric-item">
+                  <strong>2. Tata Bahasa &amp; Kosakata (語彙與語法)</strong>
+                  <p>Ketepatan struktur kalimat, kata bantu bilangan, dan penggunaan kata sambung.</p>
+                </div>
+                <div class="rubric-item">
+                  <strong>3. Kelancaran (流利度與連貫性)</strong>
+                  <p>Irama bicara wajar, tidak terlalu banyak jeda panjang yang mengganggu pemahaman.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 7: SIMULASI UJIAN LENGKAP (FULL MOCK EXAM BAND A)
+             ================================================================ -->
+        <section id="tab-mock" class="tab-view" hidden tabindex="-1">
+          <div id="mockExamIntroPanel" class="mock-intro-card">
+            <div class="mock-badge-tag">PAKET LATIHAN BAND A</div>
+            <h2 data-screen-title tabindex="-1" class="mock-intro-title">Simulasi TOCFL Band A (入門基礎級)</h2>
+            <p class="mock-intro-desc">
+              Kerjakan 10 soal Mendengarkan (聽力) dan 15 soal Membaca (閱讀) dalam 60 menit. Aplikasi memperkirakan skor latihan pada skala 0–80 per bagian.
+            </p>
+
+            <div class="mock-specs-grid">
+              <div class="spec-card">
+                <span class="spec-label">Sesi 1: Mendengarkan (聽力)</span>
+                <span class="spec-val">Soal Pilihan Ganda</span>
+                <span class="spec-sub">Audio diputar 1 kali</span>
+              </div>
+              <div class="spec-card">
+                <span class="spec-label">Sesi 2: Membaca (閱讀)</span>
+                <span class="spec-val">Soal Pilihan Ganda</span>
+                <span class="spec-sub">Kalimat, Pesan, Paragraf, Cerita</span>
+              </div>
+              <div class="spec-card">
+                <span class="spec-label">Indikasi Hasil Latihan</span>
+                <span class="spec-val">Level 1 (A1) &amp; Level 2 (A2)</span>
+                <span class="spec-sub">Berdasarkan estimasi skor</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn-primary btn-lg" id="btnStartOfficialMock">
+              Mulai Ujian Simulasi Sekarang
+            </button>
+          </div>
+
+          <div id="mockExamActivePanel" style="display: none;">
+            <div class="studio-exam-header">
+              <h2 class="studio-exam-title" data-screen-title tabindex="-1">Simulasi Band A</h2>
+              <a class="studio-exam-home" href="#beranda" data-tab="tab-home">Kembali ke beranda</a>
+            </div>
+            <div class="mock-exam-topbar">
+              <div class="mock-section-tabs">
+                <button type="button" class="mock-sec-btn active" id="btnMockSecListen">1. 聽力測驗 (Listening)</button>
+                <button type="button" class="mock-sec-btn" id="btnMockSecRead">2. 閱讀測驗 (Reading)</button>
+              </div>
+
+              <div class="mock-timer-wrap">
+                <span class="timer-label">Sisa Waktu:</span>
+                <span class="timer-digits font-mono" id="mockExamTimerDisplay">60:00</span>
+                <button type="button" class="btn-danger btn-sm" id="btnFinishExamDirect">Kumpulkan</button>
+              </div>
+            </div>
+
+            <div class="mock-exam-workspace">
+              <div class="mock-question-viewport">
+                <div id="mockActiveQuestionCard" class="question-card"></div>
+
+                <div class="mock-nav-controls">
+                  <button type="button" class="btn-secondary" id="btnMockPrev">Soal Sebelumnya</button>
+                  <button type="button" class="btn-primary" id="btnMockNext">Soal Berikutnya</button>
+                </div>
+              </div>
+
+              <div class="mock-navigator-palette">
+                <h4>Nomor Soal</h4>
+                <div class="palette-legend">
+                  <span class="legend-item"><span class="dot answered"></span> Terjawab</span>
+                  <span class="legend-item"><span class="dot flagged"></span> Ragu</span>
+                </div>
+                <div id="mockNavGrid" class="nav-number-grid"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="mockExamResultPanel" style="display: none;"></div>
+        </section>
+
+        <!-- ================================================================
+             VIEW PREDIKSI: UJIAN PREDIKSI HARI KAMIS (時代華語 BAB 1-8)
+             ================================================================ -->
+        <section id="tab-prediction" class="tab-view" hidden tabindex="-1">
+          <!-- INTRO & SETUP PANEL -->
+          <div id="predExamIntroPanel" class="pred-intro-layout">
+            <div class="pred-setup-panel">
+              <span class="pred-kicker-label">時代華語 / Bab 1–8</span>
+              <h2 data-screen-title tabindex="-1" class="pred-intro-heading">Simulasi Ujian Prediksi Bab 1–8 (Listening &amp; Reading)</h2>
+              <p class="pred-intro-lead">
+                Paket 30 soal prediksi yang disusun khusus dari kosakata dan tata bahasa Bab 1 sampai Bab 8: 15 soal Mendengarkan (聽力) dengan suara percakapan otomatis dan 15 soal Membaca (閱讀) mencakup kata bantu bilangan, waktu, posisi spasial, angka ribuan, komplemen 得, serta wacana cerita.
+              </p>
+
+              <div class="pred-config-grid">
+                <div class="pred-field">
+                  <label for="predAudioLimitSelect" class="input-label">Aturan Pemutaran Audio Listening:</label>
+                  <select id="predAudioLimitSelect" class="form-select">
+                    <option value="2" selected>Standar Ujian Kelas (Maks. 2x Putar per Soal)</option>
+                    <option value="1">Simulasi Ketat (Hanya 1x Putar per Soal)</option>
+                    <option value="0">Mode Latihan Mandiri (Bebas Putar Ulang)</option>
+                  </select>
+                </div>
+
+                <div class="pred-field">
+                  <label for="predDurationSelect" class="input-label">Batas Waktu Pengerjaan:</label>
+                  <select id="predDurationSelect" class="form-select">
+                    <option value="40" selected>40 Menit (Rekomendasi 30 Soal)</option>
+                    <option value="30">30 Menit (Latihan Kecepatan)</option>
+                    <option value="0">Tanpa Batas Waktu</option>
+                  </select>
+                </div>
+
+                <div class="pred-field">
+                  <label for="predSpeedSelect" class="input-label">Kecepatan Suara Penutur (zh-TW):</label>
+                  <select id="predSpeedSelect" class="form-select">
+                    <option value="0.86" selected>Standar Ujian (0.86x · Jelas)</option>
+                    <option value="0.76">Lebih Pelan (0.76x · Pemula)</option>
+                    <option value="1.0">Kecepatan Alami (1.0x)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pred-start-bar">
+                <button type="button" class="btn-primary btn-lg" id="btnStartPredExam">
+                  Mulai Ujian Prediksi (30 Soal)
+                </button>
+                <span class="pred-shortcut-note">Mendukung navigasi keyboard penuh selama ujian berlangsung.</span>
+              </div>
+            </div>
+
+            <aside class="pred-ledger-panel" aria-label="Distribusi Soal per Bab">
+              <div class="pred-ledger-head">
+                <h3>Kisi-Kisi Distribusi Bab 1–8</h3>
+                <span>15 聽力 · 15 閱讀</span>
+              </div>
+              <div class="pred-ledger-scroll">
+                <table class="pred-ledger-table">
+                  <thead>
+                    <tr>
+                      <th>Bab</th>
+                      <th>Topik Utama</th>
+                      <th>聽力</th>
+                      <th>閱讀</th>
+                    </tr>
+                  </thead>
+                  <tbody id="predSyllabusLedgerBody"></tbody>
+                </table>
+              </div>
+            </aside>
+          </div>
+
+          <!-- ACTIVE EXAM WORKSPACE -->
+          <div id="predExamActivePanel" style="display: none;">
+            <div class="studio-exam-header">
+              <h2 class="studio-exam-title" data-screen-title tabindex="-1">Prediksi Bab 1–8</h2>
+              <a class="studio-exam-home" href="#beranda" data-tab="tab-home">Kembali ke beranda</a>
+            </div>
+            <div class="mock-exam-topbar pred-active-topbar">
+              <div class="mock-section-tabs">
+                <button type="button" class="mock-sec-btn active" id="btnPredSecListen">1. 聽力 Listening (0/15)</button>
+                <button type="button" class="mock-sec-btn" id="btnPredSecRead">2. 閱讀 Reading (0/15)</button>
+              </div>
+
+              <div class="mock-timer-wrap">
+                <label class="toggle-pill-switch pred-assist-toggle" title="Tampilkan atau sembunyikan bantuan Pinyin dan arti bahasa Indonesia selama latihan">
+                  <input type="checkbox" id="predToggleAssist" checked>
+                  <span>Pinyin &amp; Arti</span>
+                </label>
+                <span class="timer-label" id="predExamTimerLabel">Sisa Waktu:</span>
+                <span class="timer-digits font-mono pred-tabular" id="predExamTimerDisplay">40:00</span>
+                <button type="button" class="btn-danger btn-sm" id="btnFinishPredExam">Kumpulkan Ujian</button>
+              </div>
+            </div>
+
+
+            <div class="mock-exam-workspace">
+              <div class="mock-question-viewport">
+                <div id="predActiveQuestionCard" class="question-card"></div>
+
+                <div class="mock-nav-controls">
+                  <button type="button" class="btn-secondary" id="btnPredPrev">Soal Sebelumnya</button>
+                  <button type="button" class="btn-primary" id="btnPredNext">Soal Berikutnya</button>
+                </div>
+
+                <div class="pred-kbd-footer">
+                  Pintasan Keyboard: <code>[1]</code> <code>[2]</code> <code>[3]</code> Pilih Opsi · <code>[Panah Kiri/Kanan]</code> Navigasi Soal · <code>[R]</code> Putar Audio · <code>[F]</code> Tandai Ragu
+                </div>
+              </div>
+
+              <aside class="mock-navigator-palette pred-palette-card" aria-label="Peta Nomor Soal">
+                <div class="pred-palette-top">
+                  <h4>Peta 30 Soal</h4>
+                  <span id="predAnsweredSummary" class="pred-tabular">Terjawab: 0 / 30 soal</span>
+                </div>
+                <div class="palette-legend">
+                  <span class="legend-item"><span class="dot answered"></span> Terjawab</span>
+                  <span class="legend-item"><span class="dot flagged"></span> Ragu</span>
+                </div>
+
+                <div class="pred-palette-group-label">Sesi 1 · 聽力 Listening (1–15)</div>
+                <div id="predNavGridListen" class="nav-number-grid"></div>
+
+                <div class="pred-palette-group-label" style="margin-top: 1rem;">Sesi 2 · 閱讀 Reading (16–30)</div>
+                <div id="predNavGridRead" class="nav-number-grid"></div>
+              </aside>
+            </div>
+          </div>
+
+          <!-- DIAGNOSTIC RESULT & FULL ITEM REVIEW -->
+          <div id="predExamResultPanel" style="display: none;"></div>
+        </section>
+
+        <!-- ================================================================
+             VIEW 8: BANK KOSAKATA RESMI (TOCFL 8.000 WORDS EXPLORER)
+             ================================================================ -->
+        <section id="tab-vocab" class="tab-view" hidden tabindex="-1">
+          <div class="view-header-bar">
+            <div>
+              <h2 data-screen-title tabindex="-1" class="view-title">Bank kosakata</h2>
+              <p class="view-desc">Database resmi SC-TOP untuk kategori Novice 1, Novice 2, Band A Level 1, dan Level 2 lengkap dengan arti Bahasa Indonesia, fitur perbesar huruf Tianzige, dan audio pelafalan.</p>
+            </div>
+            <span id="vocabCountBadge" class="badge badge-accent">1226 Kosakata</span>
+          </div>
+
+          <div class="vocab-filter-toolbar">
+            <div class="filter-group-item search-wrap">
+              <input type="text" id="vocabSearchInput" class="form-input" placeholder="Cari Hanzi, Pinyin, atau Arti Bahasa Indonesia (contoh: 學生, xue, makan)...">
+            </div>
+
+            <div class="filter-group-item">
+              <select id="vocabLevelFilter" class="form-select">
+                <option value="ALL">Semua Tingkat (全部等級)</option>
+                <option value="Novice 1">Novice 1 (準備級一級)</option>
+                <option value="Novice 2">Novice 2 (準備級二級)</option>
+                <option value="Band A - Level 1">Band A - Level 1 (入門級)</option>
+                <option value="Band A - Level 2">Band A - Level 2 (基礎級)</option>
+              </select>
+            </div>
+
+            <div class="filter-group-item">
+              <select id="vocabCategoryFilter" class="form-select">
+                <option value="ALL">Semua Kategori (全部領域)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width: 60px;">No</th>
+                  <th>Kosakata (漢字)</th>
+                  <th>Pinyin (拼音)</th>
+                  <th style="min-width: 210px;">Arti (Bahasa Indonesia)</th>
+                  <th style="width: 100px;">Jenis Kata</th>
+                  <th>Tingkat &amp; Kategori</th>
+                </tr>
+              </thead>
+              <tbody id="vocabTableBody"></tbody>
+            </table>
+          </div>
+
+          <div id="vocabPagination" class="pagination-bar"></div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ====================================================================
+       HANZI TIANZIGE ZOOM INSPECTOR MODAL
+       ==================================================================== -->
+  <dialog id="hanziZoomModal" class="studio-dialog hz-modal-overlay" aria-labelledby="hanziZoomTitle" onclick="if(event.target===this) window.FlashcardModule.closeHanziModal()">
+    <div class="hz-modal-card">
+      <div class="hz-modal-header">
+        <h2 id="hanziZoomTitle">Detail Hanzi <span lang="zh-Hant">(田字格)</span></h2>
+        <button type="button" class="btn-icon-only" onclick="window.FlashcardModule.closeHanziModal()" aria-label="Tutup detail Hanzi" autofocus>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="hanziZoomModalBody"></div>
+    </div>
+  </dialog>
+
+  <p id="studioSpeechStatus" class="studio-speech-status" role="status" hidden></p>
+
+  <dialog id="examSubmitDialog" class="studio-dialog exam-submit-dialog" aria-labelledby="examSubmitTitle" aria-describedby="examSubmitMessage">
+    <form method="dialog">
+      <h2 id="examSubmitTitle">Kumpulkan jawaban?</h2>
+      <p id="examSubmitMessage"></p>
+      <div class="exam-submit-actions">
+        <button type="submit" class="btn-secondary" value="cancel" autofocus>Kembali ke soal</button>
+        <button type="submit" class="btn-danger" value="submit">Kumpulkan &amp; lihat hasil</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Data Scripts -->
+  <script src="data/lessons_b1l1_l8.js?v=20261126-1"></script>
+  <script src="data/official_mock_data.js?v=20261126-1"></script>
+  <script src="data/prediction_exam_b1l1_l8.js?v=20261126-1"></script>
+  <script src="data/tocfl_vocab_band_a.js?v=20261126-1"></script>
+
+  <!-- Module Scripts -->
+  <script src="modules/vocab_dictionary.js?v=20261126-1"></script>
+  <script src="modules/flashcard_module.js?v=20261126-1"></script>
+  <script src="modules/reading_module.js?v=20261126-1"></script>
+  <script src="modules/listening_module.js?v=20261126-1"></script>
+  <script src="modules/writing_module.js?v=20261126-1"></script>
+  <script src="modules/speaking_module.js?v=20261126-1"></script>
+  <script src="modules/mock_exam_module.js?v=20261126-1"></script>
+  <script src="modules/prediction_exam_module.js?v=20261126-1"></script>
+
+  <!-- Core App Controller -->
+  <script src="app.js"></script>
+  <script type="module" src="studio/start.mjs"></script>
+</body>
+</html>

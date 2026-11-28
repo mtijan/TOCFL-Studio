@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Third-party study materials (textbook slides, official TOCFL PDFs, fonts) are kept
+# locally only: they are not ours to redistribute in a public repository.
+materials/
+
+# Engineering documentation and its offline portal are kept locally only.
+docs/
+
+# Datasets copied from copyrighted sources, kept locally only:
+# official SC-TOP mock test items, 時代華語 textbook lessons, and the SC-TOP vocabulary list.
+web/data/official_mock_data.js
+web/data/lessons_b1l1_l8.js
+web/data/tocfl_vocab_band_a.js

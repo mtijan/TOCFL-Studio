@@ -1,0 +1,6 @@
+# Use LF for text files so a Windows checkout (core.autocrlf=true) does not churn line endings.
+* text=auto eol=lf
+
+# BR-001: the canonical datasets must stay byte-for-byte identical, including their
+# existing CRLF line endings, so Git stores them exactly as they are.
+web/data/*.js -text
